@@ -1,0 +1,157 @@
+*,
+*::before,
+*::after {
+  padding: 0;
+  margin: 0;
+  border: none;
+
+  box-sizing: border-box;
+}
+*::before,
+*::after {
+  display: inline-block;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+  display: inline-block;
+}
+li {
+  list-style: none;
+}
+img {
+  vertical-align: middle;
+  max-width: 100%;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: inherit;
+  font-size: inherit;
+}
+html,
+body {
+  line-height: 1;
+  height: 100%;
+}
+
+/* FORM */
+input,
+button,
+textarea {
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  color: inherit;
+  background-color: transparent;
+}
+input,
+textarea {
+  width: 100%;
+}
+
+button,
+select,
+option,
+a {
+  cursor: pointer;
+}
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+textarea {
+  appearance: none;
+}
+
+body{
+  display: flex;
+  flex-direction: column;
+}
+
+.main {
+  flex-grow: 1;
+}
+
+.container {
+  max-width: 1280px;
+  padding-left: 15px;
+  padding-right: 15px;
+  margin: 0 auto;
+}
+
+header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header {
+  position: fixed;
+  width: 100%;
+  background-color: black;
+  padding: 24px;
+}
+
+.navigation-list, .social-media-list {
+ display: flex;
+ gap: 50px;
+}
+
+.navigation-element, .social-media-element {
+  color: #4ea7d3;
+  text-decoration: none;
+  font-size: 25px;
+  font-family: "Bebas Neue",sans-serif;
+  line-height: 1.2;
+}
+
+.navigation-element:hover, .social-media-element:hover {
+  color: #92002c;
+  transition: color 0.2s;
+}
+
+.navigation-element:after {
+
+}
+
+.logo {
+  color: #92002c;
+  font-family: "Fruktur",sans-serif;
+  line-height: 1.2;
+  font-size: 60px;
+}
+
+.subscribe-button {
+ background-color: #92002c;
+ color: black;
+ font-family: "Bebas Neue",sans-serif;
+ border-radius: 30px;
+ padding: 20px;
+ font-size: 25px;
+}
+
+.subscribe-button:hover {
+background-color: rgb(172, 0, 49);
+}
+
+.social-media-element {
+  font-size: 20px;
+}
+
+footer .container{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.maneskin-archive {
+  color: #92002c;
+}
+
+.footer{
+  background-color: black;
+  padding: 44px;
+}
