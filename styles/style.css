@@ -121,7 +121,7 @@ header .container {
   color: #92002c;
   font-family: "Fruktur",sans-serif;
   line-height: 1.2;
-  font-size: 60px;
+  font-size: 55px;
 }
 
 .subscribe-button {
@@ -131,6 +131,7 @@ header .container {
  border-radius: 30px;
  padding: 20px;
  font-size: 25px;
+ text-transform: uppercase;
 }
 
 .subscribe-button:hover {
@@ -154,4 +155,21 @@ footer .container{
 .footer{
   background-color: black;
   padding: 44px;
+}
+
+.hero-section-title{
+  color: #92002c;
+  font-family: "Fruktur",sans-serif;
+  font-size: 40px;
+  line-height: 1.2;
+}
+
+.hero-section-text{
+  color: #4ea7d3;
+  font-size: 20px;
+  font-family: "Bebas Neue",sans-serif;
+}
+
+.hero-section {
+  background: rgb(27, 23, 23);
 }
